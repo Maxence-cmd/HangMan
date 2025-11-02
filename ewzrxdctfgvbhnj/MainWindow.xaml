@@ -1,0 +1,124 @@
+﻿<Window x:Class="Pendu.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Pendu"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800" Background="#F0F4F8">
+
+    <Grid>
+
+        <Grid.RowDefinitions>
+            <RowDefinition Height="1*"/>
+            <RowDefinition Height="7*"/>
+            <RowDefinition Height="1*"/>
+        </Grid.RowDefinitions>
+        <Grid.Resources>
+            <Style TargetType="{x:Type Button}">
+                <Setter Property="Margin" Value="4"/>
+                <Setter Property="Padding" Value="10,5"/>
+                <Setter Property="FontSize" Value="18"/>
+                <Setter Property="FontWeight" Value="SemiBold"/>
+                <Setter Property="Background" Value="#E0E5EC"/>
+                <!-- gris doux -->
+                <Setter Property="Foreground" Value="#2C3E50"/>
+                <!-- bleu foncé -->
+                <Setter Property="BorderBrush" Value="#BDC3C7"/>
+                <Setter Property="BorderThickness" Value="1"/>
+                <Style.Triggers>
+                    <Trigger Property="IsMouseOver" Value="True">
+                        <Setter Property="Background" Value="#AED6F1"/>
+                        <!-- bleu clair -->
+                    </Trigger>
+                    <Trigger Property="IsPressed" Value="True">
+                        <Setter Property="Background" Value="#3498DB"/>
+                        <!-- bleu plus prononcé -->
+                        <Setter Property="Foreground" Value="White"/>
+                    </Trigger>
+                </Style.Triggers>
+            </Style>
+        </Grid.Resources>
+        <Grid Grid.Row="1">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="5*"/>
+                <ColumnDefinition Width="6*"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+
+           
+
+            <Grid x:Name="GridButon" Grid.Column="1">
+                <Grid.RowDefinitions >
+                    <RowDefinition Height="*"/>
+                    <RowDefinition Height="*"/>
+                    <RowDefinition Height="*"/>
+                    <RowDefinition Height="*"/>
+                    <RowDefinition Height="*"/>
+                    <RowDefinition Height="*"/>
+                    <RowDefinition Height="*"/>
+                </Grid.RowDefinitions>
+                <Grid.ColumnDefinitions >
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+                <Button x:Name="btnA" Content="A" Grid.Row="0" Grid.Column="0" Click="BTN_Click" />
+                <Button x:Name="btnB" Content="B" Grid.Row="0" Grid.Column="1" Click="BTN_Click"/>
+                <Button x:Name="btnC" Content="C" Grid.Row="0" Grid.Column="2" Click="BTN_Click"/>
+                <Button x:Name="btnD" Content="D" Grid.Row="0" Grid.Column="3" Click="BTN_Click"/>
+                <Button x:Name="btnE" Content="E" Grid.Row="1" Grid.Column="0" Click="BTN_Click"/>
+                <Button x:Name="btnF" Content="F" Grid.Row="1" Grid.Column="1" Click="BTN_Click"/>
+                <Button x:Name="btnG" Content="G" Grid.Row="1" Grid.Column="2" Click="BTN_Click"/>
+                <Button x:Name="btnH" Content="H" Grid.Row="1" Grid.Column="3" Click="BTN_Click"/>
+                <Button x:Name="btnI" Content="I" Grid.Row="2" Grid.Column="0" Click="BTN_Click"/>
+                <Button x:Name="btnJ" Content="J" Grid.Row="2" Grid.Column="1" Click="BTN_Click"/>
+                <Button x:Name="btnK" Content="K" Grid.Row="2" Grid.Column="2" Click="BTN_Click"/>
+                <Button x:Name="btnL" Content="L" Grid.Row="2" Grid.Column="3" Click="BTN_Click"/>
+                <Button x:Name="btnM" Content="M" Grid.Row="3" Grid.Column="0" Click="BTN_Click"/>
+                <Button x:Name="btnN" Content="N" Grid.Row="3" Grid.Column="1" Click="BTN_Click"/>
+                <Button x:Name="btnO" Content="O" Grid.Row="3" Grid.Column="2" Click="BTN_Click"/>
+                <Button x:Name="btnP" Content="P" Grid.Row="3" Grid.Column="3" Click="BTN_Click"/>
+                <Button x:Name="btnQ" Content="Q" Grid.Row="4" Grid.Column="0" Click="BTN_Click"/>
+                <Button x:Name="btnR" Content="R" Grid.Row="4" Grid.Column="1" Click="BTN_Click"/>
+                <Button x:Name="btnS" Content="S" Grid.Row="4" Grid.Column="2" Click="BTN_Click"/>
+                <Button x:Name="btnT" Content="T" Grid.Row="4" Grid.Column="3" Click="BTN_Click"/>
+                <Button x:Name="btnU" Content="U" Grid.Row="5" Grid.Column="0" Click="BTN_Click"/>
+                <Button x:Name="btnV" Content="V" Grid.Row="5" Grid.Column="1" Click="BTN_Click"/>
+                <Button x:Name="btnW" Content="W" Grid.Row="5" Grid.Column="2" Click="BTN_Click"/>
+                <Button x:Name="btnX" Content="X" Grid.Row="5" Grid.Column="3" Click="BTN_Click"/>
+                <Button x:Name="btnY" Content="Y" Grid.Row="6" Grid.Column="0" Click="BTN_Click"/>
+                <Button x:Name="btnZ" Content="Z" Grid.Row="6" Grid.Column="1" Click="BTN_Click"/>
+            </Grid>
+            <Grid x:Name="GridImage" Grid.Column="0">
+                <Grid.RowDefinitions >
+                    <RowDefinition Height="4*"/>
+                    <RowDefinition Height="*"/>
+                </Grid.RowDefinitions>
+                <Image x:Name="ImgPendu" Width="200" Height="200" Source="/Image/pendu1.png" Grid.Row="0"/>
+                <Grid Grid.Row="1">
+                    <Grid.ColumnDefinitions >
+                        <ColumnDefinition Width="3*"/>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="3*"/>
+                    </Grid.ColumnDefinitions>
+                    <Image x:Name="Imgcoeur1" Width="20" Height="20" Source="/Image/coeurnormal.png" Grid.Column="1"/>
+                    <Image x:Name="Imgcoeur2" Width="20" Height="20" Source="/Image/coeurnormal.png" Grid.Column="2"/>
+                    <Image x:Name="Imgcoeur3" Width="20" Height="20" Source="/Image/coeurnormal.png" Grid.Column="3"/>
+                    <Image x:Name="Imgcoeur4" Width="20" Height="20" Source="/Image/coeurnormal.png" Grid.Column="4"/>
+                    <Image x:Name="Imgcoeur5" Width="20" Height="20" Source="/Image/coeurnormal.png" Grid.Column="5"/>
+                </Grid>
+               
+
+            </Grid>
+        </Grid>
+        <TextBlock x:Name="Titre"  Foreground="#2C3E50" Grid.Row="0" HorizontalAlignment="Center" Height="51" FontSize="30" TextWrapping="Wrap" VerticalAlignment="Top" Width="170" Text="HANG MAN" />
+        <TextBlock x:Name="TB" TextAlignment="Center" HorizontalAlignment="Center" Height="24"  Grid.Row="2" Foreground="#1F3A93" TextWrapping="Wrap" Text="TextBlock" VerticalAlignment="Center" Width="258" FontSize="20" FontWeight="Bold"/>
+
+    </Grid>
+</Window>
