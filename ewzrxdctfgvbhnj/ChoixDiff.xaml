@@ -1,0 +1,30 @@
+﻿<Window x:Name="choixDiff" x:Class="Pendu.ChoixDiff"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Choix de la difficulté"
+        Height="400" Width="500"
+        WindowStartupLocation="CenterScreen"
+        ResizeMode="NoResize"
+        Background="#FFEFEFEF">
+    
+    <Grid>
+        <Image x:Name="fondImage"
+               Stretch="Fill"
+               Source="pack://application:,,,/Image/accueil.jpg"
+               Opacity="0.9"/>
+        <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center" >
+            <TextBlock Text="Choisis la difficulté :" 
+                       FontSize="18" 
+                       FontWeight="Bold" 
+                       HorizontalAlignment="Center" 
+                       Margin="0,0,0,15"/>
+
+            <Button x:Name="BtnFacile" Content="Facile" Width="150" Height="35" 
+                    Background="#FFB2F5B2" Click="BtnFacile_Click" MouseEnter="BtnFacile_MouseEnter" MouseLeave="Btn_MouseLeave"/>
+            <Button x:Name="BtnMoyen" Content="Moyen" Width="150" Height="35" 
+                    Background="#FFF9E79F" Click="BtnMoyen_Click" MouseEnter="BtnMoyen_MouseEnter" MouseLeave="Btn_MouseLeave"/>
+            <Button x:Name="BtnDifficile" Content="Difficile" Width="150" Height="35" 
+                    Background="#FFF5B7B1" Click="BtnDifficile_Click" MouseEnter="BtnDifficile_MouseEnter" MouseLeave="Btn_MouseLeave"/>
+        </StackPanel>
+    </Grid>
+</Window>

@@ -5,7 +5,7 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:Pendu"
         mc:Ignorable="d"
-        Title="MainWindow" Height="450" Width="800" Background="#F0F4F8">
+        Title="MainWindow" Height="450" Width="800" Background="Black">
 
     <Grid>
 
@@ -46,7 +46,7 @@
                 <ColumnDefinition Width="*"/>
             </Grid.ColumnDefinitions>
 
-           
+
 
             <Grid x:Name="GridButon" Grid.Column="1">
                 <Grid.RowDefinitions >
@@ -96,6 +96,7 @@
                     <RowDefinition Height="4*"/>
                     <RowDefinition Height="*"/>
                 </Grid.RowDefinitions>
+                <Rectangle Stroke="Black" Fill="White"  Grid.Row="0" Margin="53,26,61,10" Grid.RowSpan="2"/>
                 <Image x:Name="ImgPendu" Width="200" Height="200" Source="/Image/pendu1.png" Grid.Row="0"/>
                 <Grid Grid.Row="1">
                     <Grid.ColumnDefinitions >
@@ -113,12 +114,19 @@
                     <Image x:Name="Imgcoeur4" Width="20" Height="20" Source="/Image/coeurnormal.png" Grid.Column="4"/>
                     <Image x:Name="Imgcoeur5" Width="20" Height="20" Source="/Image/coeurnormal.png" Grid.Column="5"/>
                 </Grid>
-               
+
 
             </Grid>
         </Grid>
         <TextBlock x:Name="Titre"  Foreground="#2C3E50" Grid.Row="0" HorizontalAlignment="Center" Height="51" FontSize="30" TextWrapping="Wrap" VerticalAlignment="Top" Width="170" Text="HANG MAN" />
         <TextBlock x:Name="TB" TextAlignment="Center" HorizontalAlignment="Center" Height="24"  Grid.Row="2" Foreground="#1F3A93" TextWrapping="Wrap" Text="TextBlock" VerticalAlignment="Center" Width="258" FontSize="20" FontWeight="Bold"/>
-
+        <TextBlock x:Name="TBTimer" 
+           Text="Temps : 0 s" 
+           FontSize="20" 
+           FontWeight="Bold" 
+           Foreground="DarkBlue"
+           HorizontalAlignment="Left" 
+           Margin="586,9,0,10"/>
+        
     </Grid>
 </Window>

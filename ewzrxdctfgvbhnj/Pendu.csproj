@@ -9,8 +9,12 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <None Remove="Image\accueil.jpg" />
     <None Remove="Image\coeurnormal.png" />
     <None Remove="Image\coeurvide.png" />
+    <None Remove="Image\feu.png" />
+    <None Remove="Image\fleur.png" />
+    <None Remove="Image\foret.png" />
     <None Remove="Image\pendu1.png" />
     <None Remove="Image\pendu2.png" />
     <None Remove="Image\pendu3.png" />
@@ -22,15 +26,28 @@
     <None Remove="Son\negative_beeps-6008.mp3" />
     <None Remove="Son\orchestral-win-331233.mp3" />
     <None Remove="Son\Scandinavianz-Morning.mp3" />
+    <None Remove="Son\Sonic 1 Music_ Drowning.mp3" />
     <None Remove="Son\training-program-incorrect2-88735.mp3" />
     <None Remove="Son\verloren-89595.mp3" />
   </ItemGroup>
 
   <ItemGroup>
+    <Resource Include="Image\accueil.jpg">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Resource>
     <Resource Include="Image\coeurnormal.png">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Resource>
     <Resource Include="Image\coeurvide.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Image\feu.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Image\fleur.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Image\foret.png">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Resource>
     <Resource Include="Image\pendu3.png">
@@ -69,6 +86,9 @@
     <Resource Include="Image\pendu6.png">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Resource>
+    <Content Include="Son\Sonic 1 Music_ Drowning.mp3">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
   </ItemGroup>
 
 </Project>
