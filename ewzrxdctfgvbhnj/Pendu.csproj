@@ -12,6 +12,7 @@
     <None Remove="Image\accueil.jpg" />
     <None Remove="Image\coeurnormal.png" />
     <None Remove="Image\coeurvide.png" />
+    <None Remove="Image\desert.jpg" />
     <None Remove="Image\feu.png" />
     <None Remove="Image\fleur.png" />
     <None Remove="Image\foret.png" />
@@ -39,6 +40,9 @@
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Resource>
     <Resource Include="Image\coeurvide.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Image\desert.jpg">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Resource>
     <Resource Include="Image\feu.png">
