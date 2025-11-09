@@ -34,7 +34,8 @@ namespace Pendu
         private int maxErreurs = 6;
         private string motADeviner;
         private string motCache;
-        private MediaPlayer musiquePlayer = new MediaPlayer();
+        
+        private MediaPlayer sonicPlayer = new MediaPlayer();
         private MediaPlayer effetPlayer = new MediaPlayer();
         string[] mots;
         string[] motsFaciles = new string[]
@@ -55,11 +56,9 @@ namespace Pendu
         public MainWindow()
 
         {
-            string musique = "Scandinavianz-Morning";
             InitializeComponent();
             difficulte = ChoisirDifficulte();
             ConfigurerDifficulte();
-            JouerMusiqueDeFond(musique);
             motADeviner = motaleatoire(mots);
             motCache = motcacher(motADeviner);
             TB.Text = motCache;
@@ -144,6 +143,7 @@ namespace Pendu
             {
                 son = "orchestral-win-331233";
                 JouerEffetSon(son);
+                timer.Stop();
                 MessageBox.Show("Bravo, tu as gagné !");
                 Fin();
             }
@@ -175,17 +175,21 @@ namespace Pendu
 
             return resultat.ToString();
         }
-        private void JouerMusiqueDeFond(string son)
-        {
-            musiquePlayer.Open(new Uri(System.IO.Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "Son", son + ".mp3"), UriKind.Absolute));
-            musiquePlayer.MediaEnded += (s, e) => musiquePlayer.Position = TimeSpan.Zero; // loop
-            musiquePlayer.Play();
-        }
+       
         private void JouerEffetSon(string son)
         {
             string chemin = System.IO.Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "Son", son + ".mp3");
-            effetPlayer.Open(new Uri(chemin, UriKind.Absolute));
-            effetPlayer.Play();
+            if (son== "Sonic 1 Music_ Drowning")
+            {
+                sonicPlayer.Open(new Uri(chemin, UriKind.Absolute));
+                sonicPlayer.Play();
+            }
+            else 
+            {
+                effetPlayer.Open(new Uri(chemin, UriKind.Absolute));
+                effetPlayer.Play();
+            }
+                
         }
         private void MettreAJourImage()
         {
@@ -211,6 +215,7 @@ namespace Pendu
                 string son;
                 son = "verloren-89595";
                 JouerEffetSon(son);
+                timer.Stop();
                 MessageBox.Show("Game Over ! Le mot était : " + motADeviner);
                 Fin();
             }

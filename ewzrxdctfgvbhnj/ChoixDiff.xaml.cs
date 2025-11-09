@@ -1,19 +1,28 @@
 ﻿using System.Windows;
 using System.Windows.Input;
+using System.Windows.Media;
 using System.Windows.Media.Imaging;
 
 namespace Pendu
 {
     public partial class ChoixDiff : Window
     {
+        private MediaPlayer musiquePlayer = new MediaPlayer();
         public string DifficulteChoisie { get; private set; }
 
         public ChoixDiff()
         {
+            string musique = "Scandinavianz-Morning";
             InitializeComponent();
+            JouerMusiqueDeFond(musique);
 
         }
-
+        public void JouerMusiqueDeFond(string son)
+        {
+            musiquePlayer.Open(new Uri(System.IO.Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "Son", son + ".mp3"), UriKind.Absolute));
+            musiquePlayer.MediaEnded += (s, e) => musiquePlayer.Position = TimeSpan.Zero;
+            musiquePlayer.Play();
+        }
         private void BtnFacile_Click(object sender, RoutedEventArgs e)
         {
             DifficulteChoisie = "Facile";
