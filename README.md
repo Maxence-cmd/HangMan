@@ -12,3 +12,5 @@ En revanche, il perd si le dessin est complété avant que le mot soit trouvé o
 
 Ainsi, le but du jeu combine réflexion, logique et observation : il s’agit d’utiliser ses connaissances et sa mémoire pour proposer des lettres judicieuses tout en évitant les erreurs. 
 Le pendu sert de système de suivi des tentatives incorrectes, ajoutant un élément de suspense et de challenge.
+
+Bonne chance et bon jeu.
